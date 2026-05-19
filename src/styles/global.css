@@ -1,0 +1,47 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:        #080c14;
+  --surface:   #0e1420;
+  --surface2:  #141b28;
+  --border:    #1e2a3d;
+  --accent:    #00e5ff;
+  --accent2:   #7c3aed;
+  --green:     #00e676;
+  --red:       #ff3d5a;
+  --text:      #e8edf5;
+  --muted:     #56657e;
+  --font-head: 'Syne', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --sidebar-w: 220px;
+}
+
+html, body, #root { height: 100%; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-mono);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+::-webkit-scrollbar       { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+
+.app-shell { display: flex; height: 100vh; overflow: hidden; }
+.main      { flex: 1; overflow-y: auto; min-width: 0; }
+.page      { padding: 24px 28px; }
+
+.up   { color: var(--green); }
+.down { color: var(--red); }
+
+.section-title {
+  font-family: var(--font-head);
+  font-size: 12px; font-weight: 700;
+  margin-bottom: 12px; color: var(--muted);
+  letter-spacing: .5px; text-transform: uppercase;
+}
+
+.table-scroll { overflow-x: auto; }
